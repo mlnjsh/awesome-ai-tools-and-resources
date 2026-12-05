@@ -177,6 +177,7 @@
 | [Synthesia](https://www.synthesia.io/) | AI avatars for training/presentation videos |
 | [Topaz Video AI](https://www.topazlabs.com/topaz-video-ai) | Video upscaling and enhancement |
 | [Latte Social](https://www.latte.social/) | Auto-clip podcasts and long-form content |
+| [ViralForge](https://github.com/fendouai/ViralForge) | Local video structure analysis and editable project exports via CLI/MCP; model rendering remains incomplete. |
 
 ---
 
