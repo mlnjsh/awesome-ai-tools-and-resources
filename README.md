@@ -267,6 +267,7 @@
 | [Photoroom](https://www.photoroom.com/) | AI product photo editing |
 | [Magnific AI](https://magnific.ai/) | AI image upscaling and enhancement |
 | [Segment Anything (SAM)](https://github.com/facebookresearch/segment-anything) | Open-source image segmentation |
+| [Klarviz](https://klarviz.app) | AI visualization of room and garden renovations from uploaded photos |
 
 ---
 
