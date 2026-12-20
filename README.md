@@ -388,6 +388,7 @@ Alternatives to commercial AI products — run locally, self-host, or modify fre
 | [Granola](https://www.granola.so/) | AI notepad for meetings |
 | [Mem](https://get.mem.ai/) | AI-powered knowledge management |
 | [Rewind](https://www.rewind.ai/) | AI that remembers everything on your screen |
+| [ReMynd](https://remyndai.com/) | macOS desktop app that gives your computer local photographic memory for you and your AI agents, with local transcription and MCP support |
 | [Arc Browser](https://arc.net/) | AI-enhanced browsing experience |
 | [Raycast AI](https://www.raycast.com/ai) | AI commands in macOS launcher |
 | [Pieces](https://pieces.app/) | AI-powered developer snippet manager |
