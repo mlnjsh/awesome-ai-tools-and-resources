@@ -153,6 +153,7 @@
 
 | Tool | Type | Description |
 |------|------|-------------|
+| [SealedIn](https://sealedin.ai/) | Paid API; free MCP discovery | Privacy-focused AI router with no registration, uncensored models and abliterated routes; prepaid inference and free MCP model, pricing and documentation discovery. |
 | [Sora](https://openai.com/sora) | Commercial | OpenAI text-to-video, photorealistic |
 | [Runway Gen-3](https://runwayml.com/) | Commercial | Professional AI video generation and editing |
 | [Kling AI](https://klingai.com/) | Commercial | High-quality video generation from text/images |
