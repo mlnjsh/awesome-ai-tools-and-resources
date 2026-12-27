@@ -164,6 +164,7 @@
 | [CogVideo](https://github.com/THUDM/CogVideo) | Open-Source | Open-source text-to-video model |
 | [Open-Sora](https://github.com/hpcaitech/Open-Sora) | Open-Source | Open reproduction of Sora-like video gen |
 | [Mochi 1](https://github.com/genmoai/mochi) | Open-Source | Genmo open-source video generation |
+| [LobbyClip](https://www.lobbyclip.com/) | Commercial | Turns two photos into short duo videos for friends, couples and pets; paid with a limited conditional trial |
 
 ### Video Editing & Enhancement
 
