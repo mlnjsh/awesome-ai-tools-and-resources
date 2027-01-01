@@ -383,6 +383,7 @@ Alternatives to commercial AI products — run locally, self-host, or modify fre
 
 | Tool | Description |
 |------|-------------|
+| [Altworthy MCP](https://altworthy.com/agents) | Ask your AI assistant to compare alternatives to Big Tech apps and check who owns them. |
 | [Otter.ai](https://otter.ai/) | AI meeting transcription and notes |
 | [Fireflies.ai](https://fireflies.ai/) | AI meeting assistant and search |
 | [Granola](https://www.granola.so/) | AI notepad for meetings |
